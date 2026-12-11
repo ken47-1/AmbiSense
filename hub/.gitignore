@@ -4,4 +4,7 @@
 .vscode/launch.json
 .vscode/ipch
 
-LocationConfig_LOCAL.h
+include/config/user/HubConfig.h
+include/config/user/HardwareConfig.h
+include/config/user/LocationConfig.h
+include/config/user/LogConfig.h

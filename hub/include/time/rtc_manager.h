@@ -4,8 +4,8 @@
 /* =============== INCLUDES =============== */
 
 /* ============ CONFIG ============ */
-#include "config/HubConfig.h"
-#include "config/HardwareConfig.h"
+#include "config/HubConfig_Select.h"
+#include "config/HardwareConfig_Select.h"
 
 /* ============ THIRD-PARTY ============ */
 #include <RTClib.h>

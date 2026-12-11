@@ -4,9 +4,6 @@
 
 /* =============== INCLUDES =============== */
 
-/* ============ CONFIG ============ */
-#include "config/DisplayConfig.h"
-
 /* ============ CORE ============ */
 #include <stdint.h>
 

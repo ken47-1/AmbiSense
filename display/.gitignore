@@ -3,3 +3,8 @@
 .vscode/c_cpp_properties.json
 .vscode/launch.json
 .vscode/ipch
+
+include/config/user/DisplayConfig.h
+include/config/user/HardwareConfig.h
+include/config/user/LogConfig.h
+include/config/user/UIConfig.h

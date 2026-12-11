@@ -4,7 +4,7 @@
 /* =============== INCLUDES =============== */
 
 /* ============ CONFIG ============ */
-#include "config/DisplayConfig.h"
+#include "config/DisplayConfig_Select.h"
 
 /* ============ PROJECT ============ */
 #include "display/display_manager.h"

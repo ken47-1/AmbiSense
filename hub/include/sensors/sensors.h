@@ -4,7 +4,7 @@
 /* =============== INCLUDES =============== */
 
 /* ============ CONFIG ============ */
-#include "config/HubConfig.h"
+#include "config/HubConfig_Select.h"
 
 namespace AmbiSense::Hub {
 

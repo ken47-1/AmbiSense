@@ -5,7 +5,7 @@
 
 /* ============ CONFIG ============ */
 #include "config/PacketProtocol.h"
-#include "config/UIConfig.h"
+#include "config/UIConfig_Select.h"
 
 /* ============ PROJECT ============ */
 #include "weather/weather_types.h"

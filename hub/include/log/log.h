@@ -4,7 +4,7 @@
 /* =============== INCLUDES =============== */
 
 /* ============ CONFIG ============ */
-#include "config/LogConfig.h"
+#include "config/LogConfig_Select.h"
 
 /* ============ CORE ============ */
 #include <stdint.h>

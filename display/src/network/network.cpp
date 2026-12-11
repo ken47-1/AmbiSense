@@ -5,7 +5,7 @@
 
 /* ============ CONFIG ============ */
 #include "config/PacketProtocol.h"
-#include "config/DisplayConfig.h"
+#include "config/DisplayConfig_Select.h"
 
 /* ============ CORE ============ */
 #include <sys/time.h>
