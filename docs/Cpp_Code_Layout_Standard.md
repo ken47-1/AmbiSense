@@ -163,8 +163,8 @@ Rules:
 /* ============ LIFECYCLE ============ */
 /* init(), begin(), reset(). */
 
-/* ============ begin / update ============ */
-/* Main loop entry points. */
+/* ============ LOOP ============ */
+/* Entry points called every cycle. */
 ```
 
 Rules:
@@ -174,6 +174,7 @@ Rules:
 - The module header on line 1 includes every configuration header its public API reads.
 - Make every internal helper `static`.
 - Omit a group label when its group is empty. Do not leave an empty label.
+- PUBLIC API has T3 subsections. Name each subsection for its function. Use the shortest name that fits. LIFECYCLE, STATUS, CONTROL, LOGIC, TELEMETRY, and LOOP are examples. The list is open.
 
 ---
 
